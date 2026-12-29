@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**patypa619-dev/patypa619-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ¡Hola! Soy Elena 👋
 
-Here are some ideas to get you started:
+### Desarrolladora Web
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Me apasiona el desarrollo web y la creación de soluciones digitales que combinan funcionalidad, diseño y una excelente experiencia de usuario.
+
+Mi enfoque está en construir sitios web y aplicaciones modernas, intuitivas, responsivas y orientadas a resolver necesidades reales.
+
+---
+
+## 💻 Sobre mí
+
+- 🌐 Desarrolladora web.
+- 🚀 Interesada en crear proyectos digitales de calidad.
+- 🎨 Enfocada en diseño, funcionalidad y experiencia de usuario.
+- 📚 En constante aprendizaje y evolución tecnológica.
+
+---
+
+## 🛠️ Tecnologías y herramientas
+
+Go, PHP, Javascript...
