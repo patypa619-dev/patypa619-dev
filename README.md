@@ -20,4 +20,6 @@ Mi enfoque está en construir sitios web y aplicaciones modernas, intuitivas, re
 
 ## 🛠️ Tecnologías y herramientas
 
-Go, PHP, Javascript...
+- Go
+- PHP
+- JavaScript
